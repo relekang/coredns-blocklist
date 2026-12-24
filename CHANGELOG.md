@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.13.8](https://github.com/relekang/coredns-blocklist/compare/v1.13.7...v1.13.8) (2026-12-20)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/miekg/dns to v1.1.74 ([2361b03](https://github.com/relekang/coredns-blocklist/commit/2361b03677bf267ddca3cc7b95899be6f265fc61))
+* Prevent release version rollback ([d47a8ce](https://github.com/relekang/coredns-blocklist/commit/d47a8ce908d1fb6851583e946c3d9d6cf997961c))
+
 ## [1.13.7](https://github.com/relekang/coredns-blocklist/compare/v1.13.6...v1.13.7) (2026-10-28)
 
 
